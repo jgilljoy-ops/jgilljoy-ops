@@ -76,5 +76,6 @@ fear_level: "Courage-the-Cowardly-Dog levels, handled anyway"
 <div align="center">
 
 *"I may be scared. But I'm still going in."* — Courage, probably also me during exam week
+<br>
 <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZmJwY3I2czc0a21saGRkY20yMzY2eHQyNHAzY2F5M3RhNDBtMXc5ciZlcD12MV9naWZzX3NlYXJjaCZjdD1n/a4cWhYqiTRpDCVP6Aa/giphy.gif" width="200" alt="Courage screaming again"/>
 </div>
