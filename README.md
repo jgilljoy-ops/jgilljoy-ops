@@ -21,7 +21,7 @@
 
 ### 🐾 about_me.md
 
-I'm Joy — a Computer Science student at Concordia University who spent **7 years driving long-haul trucks** before deciding compilers were less scary than winter highways (they were not, but I stayed anyway). Like a certain small pink dog from a certain spooky farmhouse, I get nervous about a lot of things — production bugs, exam rooms, `git push --force` — and show up regardless.
+I'm Joy a Computer Science student at Concordia University who spent **7 years driving long-haul trucks** before deciding compilers were less scary than winter highways (they were not, but I stayed anyway). Like a certain small pink dog from a certain spooky farmhouse, I get nervous about a lot of things! production bugs, exam rooms, `git push --force`  and show up regardless.
 
 I'm currently aiming to transfer into Concordia's BSc in Computer Science and eventually land in **defence technology**, where the fleet-logistics and telematics instincts from my trucking days actually turn into a résumé asset instead of a plot twist.
 
@@ -36,9 +36,9 @@ fear_level: "Courage-the-Cowardly-Dog levels, handled anyway"
 
 ### 📡 currently_running.log
 
-**`smart-campus-event-planner`** — a 4-person team web app built for SOEN 287 (Web Programming): event discovery, role-based dashboards, and a Node.js/MySQL backend bolted onto a hand-rolled HTML/CSS/JS frontend. Shipped both deliverables, survived the group-project matrix.
+**`smart-campus-event-planner`**  a 4-person team web app built for SOEN 287 (Web Programming): event discovery, role-based dashboards, and a Node.js/MySQL backend bolted onto a hand-rolled HTML/CSS/JS frontend. Shipped both deliverables, survived the group-project matrix.
 
-**`trading-bots/`** — a small fleet of algorithmic trading tools I build and iterate on for fun and P&L:
+**`trading-bots/`**  a small fleet of algorithmic trading tools I build and iterate on for fun and P&L:
 - `memebot` — Solana memecoin scalper, currently on **v16 "Quote-Truth Edition"**, using real Jupiter sell quotes as its price oracle plus a rug guard and ratchet-trailing exit system
 - `qqqm-bot` — v10, NYSE-calendar-aware with rotating logs and risk circuit breakers
 - an IBKR-connected NASDAQ paper trading bot and a Polymarket prediction-market bot round out the fleet
@@ -62,18 +62,6 @@ fear_level: "Courage-the-Cowardly-Dog levels, handled anyway"
 
 </div>
 
-<br>
-
-### 📊 stats.exe
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=jgilljoy-ops&show_icons=true&hide_border=true&bg_color=000000&title_color=39FF14&icon_color=39FF14&text_color=c9ffcb&ring_color=39FF14" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=jgilljoy-ops&hide_border=true&background=000000&stroke=39FF14&ring=39FF14&fire=39FF14&currStreakLabel=39FF14&sideLabels=c9ffcb&currStreakNum=c9ffcb&sideNums=c9ffcb&dates=6b8f6d" alt="GitHub Streak" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jgilljoy-ops&layout=compact&hide_border=true&bg_color=000000&title_color=39FF14&text_color=c9ffcb&langs_count=8" alt="Top Languages" />
-
-</div>
 
 <br>
 
