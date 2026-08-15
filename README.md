@@ -41,7 +41,6 @@ fear_level: "Courage-the-Cowardly-Dog levels, handled anyway"
 **`trading-bots/`**  a small fleet of algorithmic trading tools I build and iterate on for fun and P&L:
 - `memebot` — Solana memecoin scalper, currently on **v16 "Quote-Truth Edition"**, using real Jupiter sell quotes as its price oracle plus a rug guard and ratchet-trailing exit system
 - `qqqm-bot` — v10, NYSE-calendar-aware with rotating logs and risk circuit breakers
-- an IBKR-connected NASDAQ paper trading bot and a Polymarket prediction-market bot round out the fleet
 
 <br>
 
